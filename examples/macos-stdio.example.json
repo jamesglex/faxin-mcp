@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "faxin-local": {
+      "command": "/Users/YOUR_USER/Applications/faxin-mcp/.venv/bin/python",
+      "args": [
+        "-I",
+        "/Users/YOUR_USER/Applications/faxin-mcp/bridge.py"
+      ]
+    }
+  }
+}
